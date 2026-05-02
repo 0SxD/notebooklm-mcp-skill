@@ -1,0 +1,11 @@
+# Session logs -- contain query history, keep local
+session_logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
